@@ -78,6 +78,24 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+@media (max-width: 575.98px) {
+  .about-heading {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+    .profile {
+      order: 1;
+      width: min(60vw, 208px);
+      margin: 0 auto 1.2rem;
+
+      figure {
+        margin: 0;
+      }
+    }
+  }
+}
+
 @media (min-width: 576px) {
   .profile {
     width: 30%;

@@ -6,7 +6,10 @@ subtitle:
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: yu-zhou-forest.webp
+  image_alt: Yu Zhou
+  image_width: 480
+  image_height: 600
   image_circular: false
 
 announcements:
